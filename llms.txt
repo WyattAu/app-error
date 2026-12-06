@@ -1,0 +1,15 @@
+# app-error
+
+> Common application error variants with recovery classification. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [error-classify](https://docs.rs/error-classify): v0.3.1, Common application error variants with recovery classification
+- [error-classify-derive](https://docs.rs/error-classify-derive): v0.1.1, Common application error variants with recovery classification
+
+## Docs
+
+- [app-error site](https://app-error.wyattau.com/)
+- [Source](https://github.com/WyattAu/app-error)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
