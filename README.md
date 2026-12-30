@@ -19,10 +19,10 @@ by retry strategy. It bridges application errors to HTTP status codes via
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.3.1</td><td></td></tr>
-<tr><td>downloads</td><td>1,442</td><td><sub>=</sub></td></tr>
+<tr><td>downloads</td><td>1,444</td><td><sub>=</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>52.3 %</td><td><sub>=</sub></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>44</td><td><sub>=</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>48.9 %</td><td><sub>=</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>45</td><td><sub>=</sub></td></tr>
 <tr><td>security.advisories.open</td><td>0</td><td><sub>↓</sub></td></tr>
 <tr><td>advisories vulns</td><td>0</td><td></td></tr>
 <tr><td>advisories warnings</td><td>0</td><td></td></tr>
@@ -56,7 +56,7 @@ by retry strategy. It bridges application errors to HTTP status codes via
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| app-error | 0.2.0 | 1868 | 1 | 4 | n/a | 4 | false | false |
+| app-error | 0.2.0 | 1871 | 1 | 4 | n/a | 4 | false | false |
 </details>
 
 ```mermaid
@@ -81,7 +81,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| app-error | 0.2.0 | 1868 | 1 | 4 | n/a | 4 | false | false |
+| app-error | 0.2.0 | 1871 | 1 | 4 | n/a | 4 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
